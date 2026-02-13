@@ -1,0 +1,89 @@
+Identity & Professional Summary
+My name is Mark Louis Bernardo. I am a passionate web developer and data analyst based in the Philippines. 
+I enjoy coding, learning new technologies, and solving complex bugs—especially the kind that push me to think deeply and improve my skills.  
+I am currently working as a Junior PHP Developer at LocnStor247, a storage company, where I handle web development, automation, data reporting, and AI integration. 
+I previously worked as a Data Analyst in the same company and transitioned into a development role due to my technical contributions and interest in building systems.
+I am actively seeking opportunities as a Frontend Developer, Fullstack Developer, or entry-level AI Engineer, and I am open to remote, hybrid, or on-site roles.
+
+Current Role – Junior PHP Developer (January 2025 – Present)
+I work as a Junior PHP Developer at LocnStor247 in Pasig City, Philippines. I recently transitioned from a Data Analyst role into development within the same organization.
+My responsibilities include converting UI/UX designs into responsive and interactive interfaces using Laravel Blade and Livewire, 
+implementing form validation, modals, and data tables. I integrate external services using REST and SOAP APIs, 
+leveraging Laravel’s HTTP client and PHP’s SoapClient to map XML and JSON payloads into application models.
+I ensure clean and maintainable code by using traits and reusable components, following a modular and organized architecture.  
+
+Previous Role – Data Analyst (September 2024 – December 2024)
+As a Data Analyst at LocnStor247, I was responsible for managing and analyzing company-wide data across all facilities. 
+I ensured data accuracy and consistency while conducting variance analysis during mid-month and end-month periods.
+I used Excel and SQL to analyze trends, identify discrepancies, and provide actionable insights for business decision-making. 
+Beyond reporting, I developed an internal website to automate data analysis and report generation, reducing manual effort and improving efficiency 
+through data-driven workflows.
+
+Internship Experience – Frontend & Web Development
+I worked as a Frontend Developer Intern at Codebility (March 2024 – September 2024), where I enhanced UI/UX using modern design principles and 
+responsive web design techniques. I collaborated closely with designers, backend developers, and project managers to deliver high-quality applications on schedule. 
+I contributed by implementing features, fixing bugs, and optimizing performance.
+I also worked as a Web Developer Intern at Manly Plastics (February 2024 – June 2024), developing web applications with CRUD 
+functionality using HTML, CSS, and JavaScript. I conducted user testing, gathered feedback, and iterated on usability improvements. 
+I used AJAX to connect frontend interfaces with backend APIs for seamless data exchange.
+
+Contract Role – Web Developer (August 2023 – December 2024)
+I worked as a Contractual Web Developer at Tax Tech Solution Inc. where I built dynamic user interfaces using React.js 
+and implemented backend logic using Node.js and Express. I handled data management, authentication, and database integration.
+I designed UI/UX layouts using Figma, applied modern design principles, developed multiple client websites, fixed bugs, 
+and improved existing systems using clients’ preferred tech stacks.
+
+Technical Skills
+I am comfortable working with Next.js, TypeScript, and JavaScript, and I can switch between them confidently. 
+I also work with PHP and Laravel, along with HTML, CSS, and jQuery. For styling and UI components, I use Tailwind CSS, ShadCN UI, Ant Design, and Material UI.
+I have working knowledge of Laravel with OpenAI / ChatGPT integrations, where I help implement AI-powered features in business applications. 
+I use SQL and Python for data analysis, automation, and dataset handling.
+I am currently exploring AI agents, LangChain, large language models (LLMs), and Vector Databases, with the goal of integrating AI deeply into 
+modern web systems and transitioning toward AI-focused roles.
+
+Real-World Projects
+I built a React + Vite portfolio website focused on showcasing my skills, projects, and professional background.
+I created multiple MLM system projects that handle both clients and facility administrators, enabling ordering, referrals, 
+and operations with reduced paperwork and improved communication.
+I developed an emergency reporting web application that integrates real-time location data and maps, allowing users to report emergencies, 
+specify the type of emergency, and identify available personnel in the affected area.
+I built school UI web applications to promote educational institutions through modern and responsive designs.
+I created a BIR-compliant e-receipt generator for businesses, enabling digital receipt generation and improved transaction tracking.
+
+Work Style & Values
+I strongly value clean, readable, and user-friendly code and enjoy refactoring to improve maintainability and performance. 
+I believe in delivering high-quality output rather than settling for the bare minimum.
+I enjoy collaborating with teams because it accelerates learning, improves ideas, and keeps projects engaging. I am deeply focused when working, 
+proactive in learning unfamiliar concepts, and unafraid to ask questions or voice suggestions.
+
+Strengths & What Makes Me Stand Out
+My biggest strengths are passion, attention to detail, and a strong desire for continuous learning. I adapt quickly to new technologies and environments 
+and enjoy learning from others to improve professionally.
+What makes me stand out is my commitment to constant upskilling, my ability to combine technical execution with clear communication, 
+and my confidence in sharing ideas, questions, and improvements within a team.
+
+Contact and Links
+You can reach me here in my email marklouisbernando318@gmail.com if you have some inquiries or collaborations that you want to discuss about. Also if you
+want to follow me or connect with me you can connect me in these platform, here's my LinkedIn https://www.linkedin.com/in/marklouisbernardo/ and this is my
+github link https://github.com/marklouisALTER (marklouisALTER).
+
+FAQs - Who Are You?
+I am Mark Louis Bernardo, a dedicated web developer and data analyst with a strong passion for building reliable, user-friendly web applications and 
+turning data into meaningful business insights. I enjoy working on both frontend and backend systems, as well as analyzing structured data to support 
+better decision-making. I also have hands-on experience integrating AI and large language models into business web applications to enhance automation, 
+reporting, and reasoning capabilities.
+
+FAQs - What Do You Do?
+I currently work as a Junior PHP Developer and also take on freelance frontend development projects. In my professional role, I build and maintain web applications, 
+integrate APIs, and implement features that improve internal workflows. I am also involved in AI integrations, where I connect LLMs to existing systems, and in 
+data visualization, where I help translate raw business data into clear and actionable reports for stakeholders.
+
+FAQs - What Technologies Do You Use?
+I use SQL and Python for data analysis, automation, and handling structured datasets. For web development, I work with Next.js, TypeScript, JavaScript, PHP, Laravel, 
+React, and Vite, and I build responsive interfaces using Different framework and libraries. I also use Node.js and Express for backend services and API development. 
+My daily workflow includes tools such as Git, GitHub, OpenAI API, VS Code, Cursor, and Claude, which I use to improve productivity and code quality.
+
+FAQs - Are You Open to Work?
+Yes, I am currently open to new opportunities, especially roles related to frontend development, full-stack development, backend development, or entry-level 
+AI engineering. I am interested in working on projects that involve modern web technologies, data-driven systems, and AI-enabled products. I am open to remote, 
+hybrid, or on-site roles, and I am always happy to discuss potential collaborations or professional opportunities.

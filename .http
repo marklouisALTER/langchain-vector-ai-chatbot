@@ -1,0 +1,6 @@
+POST localhost:3001/api/v1/chat
+Content-Type: application/json
+
+{
+  "question": "What technologies do you use?"
+}
