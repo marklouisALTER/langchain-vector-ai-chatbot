@@ -12,7 +12,12 @@ export const chatService = {
     async chatBot(question: string, convHistory: string[]){
         try{ 
             const openAIApiKey = process.env.OPENAI_API_KEY;
-            const llm = new ChatOpenAI({ openAIApiKey });
+            const llm = new ChatOpenAI({ 
+                openAIApiKey,
+                model: "gpt-3.5-turbo",
+                maxTokens: 300,
+                timeout: 15000
+             });
 
             // I created a prompt for us to make it turn the question into standalone question
             // its like we are removing the unecessary word for better or accurate response.
